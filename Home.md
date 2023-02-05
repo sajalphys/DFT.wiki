@@ -16,6 +16,8 @@ https://www.quantum-espresso.org/Doc/INPUT_PW.html
 http://www.pseudo-dojo.org/ 
 
 https://nninc.cnf.cornell.edu/periodic_table.html 
+import AngToBohr from '../src/apps/angToBohr';
+
 
 https://pranabdas.github.io/espresso/category/hands-on 
 
